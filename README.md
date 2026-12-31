@@ -4,6 +4,7 @@
 
 *7 years of building backend systems for banking, airlines and healthcare. Now pursuing an M.Tech in AI at IIT Jodhpur.*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A2458?style=flat-square&logo=githubpages&logoColor=white)](https://yourusername.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/dishasinghania)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Disha-Singhania-2)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=YqlS5bkAAAAJ&hl=en)
